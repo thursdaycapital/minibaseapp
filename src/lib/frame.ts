@@ -21,7 +21,7 @@ export const absoluteUrl = (path: string) =>
 export function frameHtml({ image, buttons, postUrl }: FrameOptions) {
   const parts = [
     '<!doctype html><html><head>',
-    '<meta property="og:title" content="每日敲木鱼101次">',
+    '<meta property="og:title" content="每日敲木鱼99次">',
     `<meta property="og:image" content="${escapeAttr(image)}">`,
     '<meta name="fc:frame" content="vNext">',
     `<meta name="fc:frame:image" content="${escapeAttr(image)}">`,

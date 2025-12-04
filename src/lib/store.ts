@@ -3,7 +3,7 @@ const globalAny = globalThis as unknown as { woodfishStore?: Map<string, number>
 const store: Map<string, number> =
   globalAny.woodfishStore ?? (globalAny.woodfishStore = new Map<string, number>());
 
-export const DAILY_LIMIT = 101;
+export const DAILY_LIMIT = 99;
 
 const today = () => new Date().toISOString().slice(0, 10);
 

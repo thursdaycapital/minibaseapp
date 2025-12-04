@@ -7,9 +7,9 @@ const escapeXml = (value: string) =>
 
 export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
-  const title = escapeXml(searchParams.get("text") ?? "每日敲木鱼 101 次");
+  const title = escapeXml(searchParams.get("text") ?? "每日敲木鱼 99 次");
   const subtext = escapeXml(
-    searchParams.get("subtext") ?? "敲够 101 次，功德 +1"
+    searchParams.get("subtext") ?? "敲够 99 次，功德 +1"
   );
   const listRaw = searchParams.get("list");
   const list = listRaw

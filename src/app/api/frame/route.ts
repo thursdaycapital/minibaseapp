@@ -6,8 +6,8 @@ export const runtime = "nodejs";
 const introImage = () =>
   absoluteUrl(
     `/api/frame/image?text=${encodeURIComponent(
-      "每日敲木鱼 101 次"
-    )}&subtext=${encodeURIComponent("点击敲木鱼，今日限 101 次")}`
+      "每日敲木鱼 99 次"
+    )}&subtext=${encodeURIComponent("点击敲木鱼，今日限 99 次")}`
   );
 
 const frameButtons = [

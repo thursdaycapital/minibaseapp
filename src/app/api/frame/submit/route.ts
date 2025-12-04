@@ -51,7 +51,9 @@ export async function POST(req: NextRequest) {
   const { count, remaining, limitReached } = incrementFor(fid);
 
   if (limitReached) {
-    return frameResponse(buildImage("今日已敲满 101 次", "明天再来积德吧"));
+    return frameResponse(
+      buildImage(`今日已敲满 ${DAILY_LIMIT} 次`, "明天再来积德吧")
+    );
   }
 
   return frameResponse(

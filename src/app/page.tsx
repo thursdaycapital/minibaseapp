@@ -10,11 +10,11 @@ export default function Home() {
           Farcaster Mini App
         </p>
         <h1 className="text-4xl font-semibold leading-tight sm:text-5xl">
-          每日敲木鱼 101 次 · 带排行榜
+          每日敲木鱼 99 次 · 带排行榜
         </h1>
         <p className="text-lg text-slate-600">
-          按钮 1「敲木鱼」会为当前 fid +1（每日封顶 101 次）。按钮 2「查看榜单」返回当日 Top 5
-          计数。当前实现使用内存存储，部署到 Vercel 后用于演示。
+          按钮 1「敲木鱼」会为当前 fid +1（每日封顶 99 次）。按钮 2「查看榜单」返回当日 Top 5 计数。
+          当前实现使用内存存储，部署到 Vercel 后用于演示。
         </p>
       </header>
 
